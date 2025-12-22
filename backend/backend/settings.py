@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'structure',
     'students',
     'teachers',
+    'rest_framework',
 ]
 
 MIDDLEWARE = [
